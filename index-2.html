@@ -1,0 +1,214 @@
+ 
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Profile Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="dashboard">
+
+    <!-- SIDEBAR USING FLEXBOX -->
+    <aside class="sidebar">
+
+        <div class="logo">
+            <h2>ABC College</h2>
+            <p>Student Portal</p>
+        </div>
+
+        <nav class="menu">
+            <a href="#" class="active">🏠 Dashboard</a>
+            <a href="#profile">👤 My Profile</a>
+            <a href="#courses">📚 My Courses</a>
+            <a href="#attendance">📊 Attendance</a>
+            <a href="#results">📋 Results</a>
+            <a href="#settings">⚙ Settings</a>
+        </nav>
+
+        <div class="logout">
+            <a href="#">🚪 Logout</a>
+        </div>
+
+    </aside>
+
+
+    <!-- MAIN CONTENT -->
+    <main class="main-content">
+
+        <!-- HEADER USING FLEXBOX -->
+        <header class="topbar">
+
+            <div>
+                <h1>Student Dashboard</h1>
+                <p>Welcome back, Rahul Sharma!</p>
+            </div>
+
+            <div class="user">
+                <img src="https://placehold.co/60x60?text=RS"
+                     alt="Student">
+                <div>
+                    <h3>Rahul Sharma</h3>
+                    <p>BCA Student</p>
+                </div>
+            </div>
+
+        </header>
+
+
+        <!-- PROFILE CARD USING FLEXBOX -->
+        <section class="profile" id="profile">
+
+            <img src="https://placehold.co/140x140?text=Student"
+                 alt="Student Profile">
+
+            <div class="profile-info">
+                <h2>Rahul Sharma</h2>
+                <p>Student ID: STU101</p>
+                <p>Course: Bachelor of Computer Applications</p>
+                <p>Semester: First Semester</p>
+                <p>Email: rahul@gmail.com</p>
+            </div>
+
+            <button class="edit-btn">Edit Profile</button>
+
+        </section>
+
+
+        <!-- STATISTICS USING CSS GRID -->
+        <section class="stats-grid">
+
+            <div class="stat-card blue">
+                <h3>Total Courses</h3>
+                <h1>06</h1>
+                <p>Enrolled Courses</p>
+            </div>
+
+            <div class="stat-card green">
+                <h3>Attendance</h3>
+                <h1>85%</h1>
+                <p>Overall Attendance</p>
+            </div>
+
+            <div class="stat-card orange">
+                <h3>CGPA</h3>
+                <h1>8.5</h1>
+                <p>Academic Performance</p>
+            </div>
+
+            <div class="stat-card purple">
+                <h3>Assignments</h3>
+                <h1>12</h1>
+                <p>Completed</p>
+            </div>
+
+        </section>
+
+
+        <!-- COURSES AND ATTENDANCE USING CSS GRID -->
+        <section class="information-grid">
+
+            <div class="card" id="courses">
+
+                <h2>My Courses</h2>
+
+                <div class="course-item">
+                    <span>Web Development</span>
+                    <span>85%</span>
+                </div>
+
+                <div class="course-item">
+                    <span>Programming in C</span>
+                    <span>90%</span>
+                </div>
+
+                <div class="course-item">
+                    <span>Database Management</span>
+                    <span>75%</span>
+                </div>
+
+                <div class="course-item">
+                    <span>Mathematics</span>
+                    <span>80%</span>
+                </div>
+
+            </div>
+
+
+            <div class="card" id="attendance">
+
+                <h2>Attendance</h2>
+
+                <div class="attendance-circle">
+                    <span>85%</span>
+                </div>
+
+                <p class="attendance-text">
+                    Your attendance is good!
+                </p>
+
+            </div>
+
+        </section>
+
+
+        <!-- PERSONAL DETAILS USING CSS GRID -->
+        <section class="card personal-details">
+
+            <h2>Personal Information</h2>
+
+            <div class="details-grid">
+
+                <p><b>Full Name:</b> Rahul Sharma</p>
+
+                <p><b>Father's Name:</b> Rajesh Sharma</p>
+
+                <p><b>Date of Birth:</b> 15 August 2005</p>
+
+                <p><b>Gender:</b> Male</p>
+
+                <p><b>Mobile:</b> 9876543210</p>
+
+                <p><b>Address:</b> Haryana, India</p>
+
+            </div>
+
+        </section>
+
+
+        <!-- RECENT ACTIVITIES -->
+        <section class="card" id="results">
+
+            <h2>Recent Activities</h2>
+
+            <div class="activity">
+                <span>✓</span>
+                Web Development Assignment Submitted
+            </div>
+
+            <div class="activity">
+                <span>✓</span>
+                Programming Class Completed
+            </div>
+
+            <div class="activity">
+                <span>✓</span>
+                Database Practical Completed
+            </div>
+
+        </section>
+
+
+        <!-- FOOTER -->
+        <footer>
+            <p>© 2026 ABC College | Student Profile Dashboard</p>
+        </footer>
+
+    </main>
+
+</div>
+
+</body>
+</html>
